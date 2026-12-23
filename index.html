@@ -343,7 +343,7 @@ body{font-size:var(--fs-m);line-height:1.45}
 .dirtag{display:inline-block;font-size:var(--fs-s);font-weight:600;padding:1px 8px;border-radius:12px}.dirtag.me{background:#e0f5f0;color:#1a6650}.dirtag.them{background:#eeedfe;color:#534ab7}
 .rcbox{border:0.5px solid var(--border2);border-radius:var(--radius);padding:8px 12px;margin-top:10px;background:var(--bg)}.rcbox-h{font-size:var(--fs-s);font-weight:600;text-transform:uppercase;letter-spacing:.4px;color:var(--text2)}.rcbox-g{display:flex;gap:18px;flex-wrap:wrap;margin-top:6px}.rcbox-g small{display:block;color:var(--text3)}
 .subcard{margin-top:8px;padding:8px 10px;border:0.5px solid var(--border);border-radius:var(--radius);background:var(--bg2)}.phase-sep{font-size:var(--fs-s);font-weight:600;text-transform:uppercase;letter-spacing:.4px;color:var(--text3);margin:10px 0 6px}
-.ovw{overflow:auto;max-height:calc(100vh - 230px);border:0.5px solid var(--border);border-radius:var(--radius);scrollbar-width:thin}.ovt{border-collapse:collapse;width:100%}.ovt th{position:sticky;top:0;background:var(--bg2);text-align:left;padding:8px 10px;font-size:var(--fs-s);text-transform:uppercase;letter-spacing:.3px;color:var(--text2);cursor:pointer;white-space:nowrap;border-bottom:0.5px solid var(--border2);z-index:1}
+.ovw{overflow:auto;max-height:calc(100vh - 230px);max-height:calc(100dvh - 230px);border:0.5px solid var(--border);border-radius:var(--radius);scrollbar-width:thin}.ovt{border-collapse:collapse;width:100%}.ovt th{position:sticky;top:0;background:var(--bg2);text-align:left;padding:8px 10px;font-size:var(--fs-s);text-transform:uppercase;letter-spacing:.3px;color:var(--text2);cursor:pointer;white-space:nowrap;border-bottom:0.5px solid var(--border2);z-index:1}
 .ovt td{padding:6px 10px;border-bottom:0.5px solid var(--border);white-space:nowrap;max-width:280px;overflow:hidden;text-overflow:ellipsis}.ovt tbody tr{cursor:pointer}.ovt tbody tr:nth-child(even){background:var(--bg3)}.ovt tbody tr:hover{background:var(--bg2)}.ov-red{color:#a32d2d;font-weight:600}.ov-amb{color:#854f0b;font-weight:600}
 @media(max-width:640px){.lib-card-footer{margin-left:0}}
 .muted-s{font-size:var(--fs-s);color:var(--text2)}.inp{padding:7px 10px;border:0.5px solid var(--border2);border-radius:var(--radius);background:var(--bg);color:var(--text);font-family:var(--font);min-width:160px}
@@ -370,7 +370,7 @@ h1{font-size:var(--fs-xl);font-weight:650;letter-spacing:-.01em}
 .card{box-shadow:var(--shadow);border-radius:var(--radius-lg);transition:box-shadow .15s,border-color .15s}
 .card:hover{box-shadow:var(--shadow2);border-color:var(--border2)}
 .card[data-jid]{border-left:4px solid var(--border2)}
-.card[data-st="Wishlist"]{border-left-color:#9ca3af}.card[data-st="Contact for more info"]{border-left-color:#14b8a6}.card[data-st="Applied"]{border-left-color:#3b82f6}.card[data-st="Shortlisted"]{border-left-color:#8b5cf6}.card[data-st="Offer"]{border-left-color:#22c55e}.card[data-st="Rejected"]{border-left-color:#ef4444;opacity:.82}
+.card[data-st="Wishlist"]{border-left-color:#9ca3af}.card[data-st="On hold"]{border-left-color:#f59e0b}.card[data-st="Hired"]{border-left-color:#16a34a}.card[data-st="Withdrawn"]{border-left-color:#6b7280;opacity:.82}.card[data-st="Applied"]{border-left-color:#3b82f6}.card[data-st="Shortlisted"]{border-left-color:#8b5cf6}.card[data-st="Offer"]{border-left-color:#22c55e}.card[data-st="Rejected"]{border-left-color:#ef4444;opacity:.82}
 .job-title{font-size:var(--fs-l);font-weight:600;letter-spacing:-.005em}
 .btn{border-radius:var(--radius);font-weight:500;transition:background .12s,border-color .12s,box-shadow .12s}
 .btn:active{transform:translateY(1px)}
@@ -405,7 +405,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--cl);box-shadow:0 0 0 
 .jrow{display:grid;grid-template-columns:minmax(190px,2fr) 118px minmax(130px,1fr) minmax(150px,1.2fr) 96px 128px minmax(150px,1.8fr) 56px 128px 38px;align-items:center;gap:10px;padding:8px 12px;background:var(--bg);border:0.5px solid var(--border);border-left:4px solid var(--border2);border-radius:var(--radius);margin-bottom:6px;cursor:pointer;white-space:nowrap;transition:background .12s,box-shadow .12s}
 .jrow>div{overflow:hidden;text-overflow:ellipsis;min-width:0}.jrow:hover:not(.jhead){background:var(--bg2);box-shadow:var(--shadow)}.jr-main b{margin-right:8px}.jr-role{color:var(--text2)}.jr-edit{padding:4px 8px}
 .jhead{position:sticky;top:0;z-index:2;background:var(--bg2);cursor:default;font-size:var(--fs-s);text-transform:uppercase;letter-spacing:.3px;color:var(--text2);font-weight:600;border-left-color:transparent}
-.jrow[data-st="Wishlist"]{border-left-color:#9ca3af}.jrow[data-st="Contact for more info"]{border-left-color:#14b8a6}.jrow[data-st="Applied"]{border-left-color:#3b82f6}.jrow[data-st="Shortlisted"]{border-left-color:#8b5cf6}.jrow[data-st="Offer"]{border-left-color:#22c55e}.jrow[data-st="Rejected"]{border-left-color:#ef4444;opacity:.8}
+.jrow[data-st="Wishlist"]{border-left-color:#9ca3af}.jrow[data-st="On hold"]{border-left-color:#f59e0b}.jrow[data-st="Hired"]{border-left-color:#16a34a}.jrow[data-st="Withdrawn"]{border-left-color:#6b7280;opacity:.8}.jrow[data-st="Applied"]{border-left-color:#3b82f6}.jrow[data-st="Shortlisted"]{border-left-color:#8b5cf6}.jrow[data-st="Offer"]{border-left-color:#22c55e}.jrow[data-st="Rejected"]{border-left-color:#ef4444;opacity:.8}
 .jrow.kb-sel{outline:2px solid var(--cl);outline-offset:-2px}#pipeline-list .jrow{content-visibility:auto;contain-intrinsic-size:auto 46px}
 
 @media(max-width:480px){.view-seg .btn span{display:none}.view-seg .btn i{margin-right:0}}
@@ -445,19 +445,62 @@ input:focus,select:focus,textarea:focus{border-color:var(--cl);box-shadow:0 0 0 
 .ben-val{margin-top:8px;padding:8px 10px;border:0.5px dashed var(--border2);border-radius:var(--radius)}.ben-net{margin:6px 0;display:flex;gap:6px;align-items:center;flex-wrap:wrap}.neg-sum{line-height:1.9}
 @media(prefers-color-scheme:dark){.gbadge{background:#1d2b4a;color:#9bbcff}.nbadge{background:#143826;color:#7be0a4}.mb-t b{color:#7be0a4}}
 @media(max-width:640px){.gn-row{grid-template-columns:1fr}}
+.todo-i{display:flex;gap:8px;align-items:flex-start;padding:5px 0;font-size:var(--fs-m);cursor:pointer}.todo-i>i{margin-top:3px}.todo-b{flex:1;min-width:0;display:flex;gap:2px 14px;justify-content:space-between;flex-wrap:wrap}.todo-t{flex:1 1 240px;min-width:0}.todo-m{flex:0 1 auto}
+.ov-sortm{display:none}
+tr[data-st="Wishlist"]{--stc:#9ca3af}tr[data-st="Applied"]{--stc:#3b82f6}tr[data-st="Shortlisted"]{--stc:#8b5cf6}tr[data-st="On hold"]{--stc:#f59e0b}tr[data-st="Offer"]{--stc:#22c55e}tr[data-st="Hired"]{--stc:#16a34a}tr[data-st="Rejected"]{--stc:#ef4444}tr[data-st="Withdrawn"]{--stc:#6b7280}
+@media(max-width:640px){
+.pwa-header .bl-x{display:none}.pwa-header .btn{padding:6px 12px}.pwa-header{flex-wrap:nowrap}.sb-sync{display:none}
+.sync-bar{padding:4px calc(var(--sar) + .9rem) 4px calc(var(--sal) + .9rem)}
+.stats-row{grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:.8rem}.stat-card{padding:.4rem .6rem}.stat-card .label{font-size:12px;margin-bottom:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.stat-card .value{font-size:var(--fs-xl);font-weight:600;line-height:1.25}
+.todo-b{flex-direction:column;flex-wrap:nowrap}.todo-t{flex:none;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ov-controls{display:grid;grid-template-columns:1fr 1fr;gap:8px}.ov-controls .inp,.ov-controls select{width:100%;min-width:0;max-width:100%}#ov-q{grid-column:1/-1}.ov-range{grid-column:1/-1}.ov-sortm{display:flex;gap:8px;grid-column:1/-1}.ov-sortm select{flex:1;min-width:0}.ov-sortm .btn{white-space:nowrap}
+.ovw{max-height:none;overflow:visible;border:0;border-radius:0;background:transparent}
+.ovt,.ovt tbody{display:block;width:100%}.ovt thead{display:none}
+.ovt tbody tr{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:flex-start;padding:10px 12px;margin-bottom:8px;background:var(--bg)!important;border:0.5px solid var(--border);border-left:4px solid var(--stc,var(--border2));border-radius:var(--radius);box-shadow:var(--shadow)}
+.ovt td{display:block;padding:0;border:0;max-width:none;white-space:normal;overflow:visible;text-overflow:clip;font-size:var(--fs-m)}
+.ovt td.c-org{order:1;flex:1 1 0;min-width:0;font-weight:700;font-size:var(--fs-l)}
+.ovt td.c-status{order:2;flex:0 0 auto}
+.ovt td.c-title{order:3;flex:0 0 100%;color:var(--text2);margin-bottom:2px}
+.ovt td.c-proc{order:4;flex:0 0 auto}.ovt td.c-stage{order:5;flex:0 0 auto}
+.ovt td.c-ns{order:6;flex:0 0 100%;font-size:var(--fs-s);padding-top:5px;margin-top:3px;border-top:0.5px dashed var(--border)}
+.ovt td.c-ns::before{content:attr(data-l) ": ";color:var(--text3)}
+.ovt td.c-date,.ovt td.c-deadline,.ovt td.c-offer,.ovt td.c-who,.ovt td.c-last{order:7;flex:1 1 40%;min-width:0;font-size:var(--fs-s)}
+.ovt td.c-deadline{order:8}.ovt td.c-offer{order:9}.ovt td.c-who{order:10}.ovt td.c-last{order:11}
+.ovt td.c-date::before,.ovt td.c-deadline::before,.ovt td.c-offer::before,.ovt td.c-who::before,.ovt td.c-last::before{content:attr(data-l);display:block;font-size:11px;color:var(--text3);text-transform:uppercase;letter-spacing:.3px}
+.ovt tbody td:empty{display:none!important}
+.ovt td.c-who{display:none!important}
+select:not([data-x]),input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=hidden]):not([data-x]),textarea:not([data-x]){font-size:16px!important}select{min-height:38px}.lib-controls{min-width:0}.lib-controls select,.lib-controls .inp,.lib-controls>div{max-width:100%;min-width:0}.lib-controls select{flex:1 1 140px}.vadd{flex-wrap:wrap}.vadd input{flex:1 1 120px;min-width:0}
+.rows-on .jrow{min-width:1130px;grid-template-columns:clamp(120px,36vw,150px) 108px 124px minmax(130px,1fr) 88px 112px minmax(170px,1.6fr) 52px 120px 38px;gap:8px}
+.rows-on .jr-main{display:block;white-space:normal;padding-right:6px;box-shadow:6px 0 6px -6px rgba(0,0,0,.22)}
+.rows-on .jr-main b,.rows-on .jr-main .jr-role{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.rows-on .jr-main .jr-role{font-size:var(--fs-s);color:var(--text2)}
+.rows-on .jhead .jr-main{box-shadow:none}
+}
+@media(prefers-color-scheme:dark){.badge-applied{background:#16294a;color:#8fb8ff}.badge-interview{background:#3a2a10;color:#f3c37a}.badge-offer{background:#17301a;color:#8fd58b}.badge-rejected{background:#3c1c1c;color:#f19999}.badge-wishlist,.badge-withdrawn{background:#2d2d2f;color:#c7c7cc}.badge-test{background:#26224a;color:#b3adff}}
+@media(max-width:900px){.ovw{max-height:none}#pipeline-list .jrow{content-visibility:visible}}
+@media(max-width:640px){.ovt tbody tr::before{content:'';order:6;flex:0 0 100%;height:0;margin-top:-4px}}
+select:not([class]){background:var(--bg);color:var(--text);border:0.5px solid var(--border2);border-radius:var(--radius);padding:5px 8px;font-family:var(--font)}
+@media(prefers-color-scheme:dark){
+:root{--cv-bg:#16294a;--cv:#8fb8ff;--cv-hover:#1c3560;--app-bg:#26224a;--app:#b3adff;--app-hover:#2f2a5c;--other-bg:#3a2a10;--other:#f3c37a}
+.dirtag.me{background:#12332b;color:#7be0c4}.dirtag.them{background:#26224a;color:#b3adff}
+.rem.red{background:#3c1c1c;color:#f19999}.rem.amber{background:#3a2a10;color:#f3c37a}.rem.blue{background:#16294a;color:#8fb8ff}
+.tag-0{background:#16294a;color:#8fb8ff}.tag-1{background:#26224a;color:#b3adff}.tag-2{background:#3a2a10;color:#f3c37a}.tag-3{background:#17301a;color:#8fd58b}.tag-4{background:#2b2144;color:#c9a8f0}.tag-5{background:#3d1b3a;color:#f0a0e8}
+.ochip.o-ok{background:#12391f;color:#7be0a4}.ochip.o-notok{background:#3c1c1c;color:#f19999}
+.btn[style*="background:#fcebeb"]{background:#3c1c1c!important;color:#f19999!important;border-color:#6b2d2d!important}
+}
+@media(max-width:640px){.gross-b{display:grid;grid-template-columns:1fr 1fr;gap:6px 8px}.gross-b .gbadge{grid-column:1/-1;justify-self:start}.gn-in{min-width:0}}
 </style></head><body>
 <div class="setup-overlay" id="setup" style="display:none"><div class="setup-box"><h2><i class="ti ti-lock"></i> Sign in</h2>
 <p>Email and password of the user created in Supabase. On a phone, Safari can save them in the keychain.</p>
 <input id="lg-em" type="email" placeholder="email" autocomplete="username"><input id="lg-pw" type="password" placeholder="password" autocomplete="current-password" onkeydown="if(event.key==='Enter')login()">
 <div style="display:flex;gap:8px;justify-content:flex-end"><button class="btn" onclick="$('setup').style.display='none'">Skip (local only)</button><button class="btn primary" id="lg-btn" onclick="login()">Sign in</button></div></div></div>
-<div class="pwa-header"><div style="display:flex;gap:6px"><button class="btn" onclick="goBack()"><i class="ti ti-arrow-left"></i> Back</button><button class="btn" onclick="goHome()"><i class="ti ti-home"></i> Home</button></div>
-<div style="display:flex;gap:6px;align-items:center"><span class="sync-dot ok" id="sd1"></span><button class="btn primary" onclick="jobModal()"><i class="ti ti-plus"></i> New</button><button class="btn" onclick="pull()"><i class="ti ti-refresh"></i> Sync</button></div></div>
+<div class="pwa-header"><div style="display:flex;gap:6px"><button class="btn" onclick="goBack()"><i class="ti ti-arrow-left"></i><span class="bl-x"> Back</span></button><button class="btn" onclick="goHome()"><i class="ti ti-home"></i><span class="bl-x"> Home</span></button></div>
+<div style="display:flex;gap:6px;align-items:center"><span class="sync-dot ok" id="sd1"></span><button class="btn primary" onclick="jobModal()"><i class="ti ti-plus"></i> New</button><button class="btn" onclick="pull()" title="Sync"><i class="ti ti-refresh"></i><span class="bl-x"> Sync</span></button></div></div>
 <div class="sync-bar"><span class="sync-dot ok" id="sd2"></span><span id="sl">Starting…</span><span style="flex:1"></span>
-<button class="btn" style="font-size:var(--fs-s);padding:3px 8px" onclick="pull()"><i class="ti ti-refresh"></i> Sync</button>
+<button class="btn sb-sync" style="font-size:var(--fs-s);padding:3px 8px" onclick="pull()"><i class="ti ti-refresh"></i> Sync</button>
 <button class="btn" style="font-size:var(--fs-s);padding:3px 8px" onclick="settings()"><i class="ti ti-settings"></i> Settings</button></div>
 <div class="bottom-tabs"><button class="bottom-tab active" data-tab="overview" onclick="tab('overview')"><i class="ti ti-layout-dashboard"></i>Overview</button><button class="bottom-tab" data-tab="pipeline" onclick="tab('pipeline')"><i class="ti ti-list-details"></i>Pipeline</button><button class="bottom-tab" data-tab="docs" onclick="tab('docs')"><i class="ti ti-files"></i>Documents</button><button class="bottom-tab" data-tab="top" onclick="tab('top')"><i class="ti ti-star"></i>Top</button><button class="bottom-tab" data-tab="support" onclick="tab('support')"><i class="ti ti-folder"></i>Supporting</button><button class="bottom-tab" data-tab="career" onclick="tab('career')"><i class="ti ti-briefcase"></i>Career</button><button class="bottom-tab" data-tab="trash" onclick="tab('trash')"><i class="ti ti-trash"></i>Trash</button></div>
 <div class="app"><div class="scroll-area">
-<div class="top-bar"><div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><button class="btn" onclick="goBack()"><i class="ti ti-arrow-left"></i> Back</button><button class="btn" onclick="goHome()"><i class="ti ti-home"></i> Home</button><h1><i class="ti ti-briefcase"></i> Job tracker</h1></div><div style="display:flex;gap:8px"><button class="btn primary" onclick="jobModal()"><i class="ti ti-plus"></i> New application</button><button class="btn" onclick="exportData()"><i class="ti ti-download"></i> Export</button><label class="btn" style="cursor:pointer"><i class="ti ti-upload"></i> Import<input type="file" accept=".json" onchange="importData(event)" style="display:none"></label></div></div>
+<div class="top-bar"><div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><button class="btn" onclick="goBack()"><i class="ti ti-arrow-left"></i><span class="bl-x"> Back</span></button><button class="btn" onclick="goHome()"><i class="ti ti-home"></i> Home</button><h1><i class="ti ti-briefcase"></i> Job tracker</h1></div><div style="display:flex;gap:8px"><button class="btn primary" onclick="jobModal()"><i class="ti ti-plus"></i> New application</button><button class="btn" onclick="exportData()"><i class="ti ti-download"></i> Export</button><label class="btn" style="cursor:pointer"><i class="ti ti-upload"></i> Import<input type="file" accept=".json" onchange="importData(event)" style="display:none"></label></div></div>
 <div class="stats-row" id="stats"></div>
 <div class="tabs"><button class="tab active" data-tab="overview" onclick="tab('overview')"><i class="ti ti-layout-dashboard"></i> Overview</button><button class="tab" data-tab="pipeline" onclick="tab('pipeline')"><i class="ti ti-list-details"></i> Pipeline</button><button class="tab" data-tab="docs" onclick="tab('docs')"><i class="ti ti-files"></i> Documents</button><button class="tab" data-tab="top" onclick="tab('top')"><i class="ti ti-star"></i> Top</button><button class="tab" data-tab="support" onclick="tab('support')"><i class="ti ti-folder"></i> Supporting</button><button class="tab" data-tab="career" onclick="tab('career')"><i class="ti ti-briefcase"></i> Career</button><button class="tab" data-tab="trash" onclick="tab('trash')"><i class="ti ti-trash"></i> Trash</button></div>
 <div id="tab-pipeline" class="section">
@@ -582,7 +625,7 @@ function vAddCat(id){let v=($(id+'-new').value||'').trim();if(!v)return;const a=
 // ---- render ----
 function render(){stats();bar();renderPipeline();lib();jd();ocDocs();renderToday();renderTrash();renderTop();renderOverview();renderSupport();renderCareer();cmpBtn();fitList()}
 function stats(){const j=liveJ(),n=s=>j.filter(x=>x.status===s).length;
-$('stats').innerHTML=[['Applications',j.length],['Active',j.filter(x=>!['Rejected','Withdrawn'].includes(x.status)).length],['In selection',n('Shortlisted')],['Offers',n('Offer')],['Hired',n('Hired')],['Rejected',n('Rejected')]].map(([l,v])=>`<div class="stat-card"><div class="label">${l}</div><div class="value">${v}</div></div>`).join('')}
+$('stats').innerHTML=[['Applications',j.length],['Active',j.filter(x=>!['Rejected','Withdrawn'].includes(x.status)).length],['In selection',n('Shortlisted')],['Offers',n('Offer')],[stL('Hired'),n('Hired')],['Rejected',n('Rejected')]].map(([l,v])=>`<div class="stat-card"><div class="label">${l}</div><div class="value">${v}</div></div>`).join('')}
 
 
 
@@ -851,6 +894,8 @@ const PSLUG={'Public':'public','Private':'private','Competition':'competition'},
 const ptag=t=>t?`<span class="ptag p-${PSLUG[t]||'x'}"><i class="ti ti-${PICON[t]||'building'}"></i> ${esc(t)}</span>`:'';
 
 function ovVal(j,k){if(k==='org')return(j.org||'').toLowerCase();if(k==='title')return(j.title||'').toLowerCase();if(k==='proc')return j.procType||'~';if(k==='status')return STAT.indexOf(j.status);if(k==='stage')return((curStage(j)||{}).t||'~').toLowerCase();if(k==='date')return(j.date||'0000')+(j.dateTime||'');if(k==='deadline')return j.deadline?j.deadline+(j.deadlineTime||'00:00'):'9999';if(k==='offer'){const o=offerOf(j);return o?o.annual:0}if(k==='ns')return(j.nextStep||'~').toLowerCase();if(k==='who')return whoOf(j)||'~';if(k==='last')return j.lastContact||'0000';return''}
+function ovSortSet(k){ovS={k,d:ovS.d};renderOverview()}
+function ovDir(){ovS={k:ovS.k,d:-ovS.d};renderOverview()}
 function ovSortBy(k){ovS=ovS.k===k?{k,d:-ovS.d}:{k,d:1};renderOverview()}
 function ovOpen(id){jobModal(id)}
 function ovPreset(v){ovPre=v;const t=today();if(v==='all'){ovFrom='';ovTo=''}else if(v==='year'){ovFrom=t.slice(0,4)+'-01-01';ovTo=''}else if(v!=='custom'){ovFrom=addDays(-(+v));ovTo=''}renderOverview()}
@@ -862,13 +907,15 @@ const q=ovQ.trim().toLowerCase();if(q)L=L.filter(j=>[j.org,j.title,stL(j.status)
 L.sort((a,b)=>{const x=ovVal(a,ovS.k),y=ovVal(b,ovS.k);return(x<y?-1:x>y?1:0)*ovS.d});
 const th=OVC.map(([k,l])=>`<th onclick="ovSortBy('${k}')">${l}${ovS.k===k?(ovS.d>0?' ▲':' ▼'):''}</th>`).join(''),filt=ovQ||ovF!=='all'||ovT||ovFrom||ovTo;
 const td=j=>{const x=PRE.includes(j.status)?dlInfo(j):null,dl=j.deadline?`<span class="${x&&x.show&&x.cls==='red'?'ov-red':x&&x.show&&x.cls==='amber'?'ov-amb':''}">${fd_(j.deadline)}${j.deadlineTime?' '+j.deadlineTime:''}</span>`:'',w=whoOf(j),ld=j.lastContact?`<span class="dirtag ${j.lastContactDir==='them'?'them':'me'}">${j.lastContactDir==='them'?'Them':'Me'}</span> ${fd_(j.lastContact)}`:'';
-return`<tr onclick="ovOpen('${j.id}')"><td>${esc(j.org)}</td><td>${esc(j.title)}</td><td>${ptag(j.procType)}</td><td><span class="badge badge-${BC[j.status]||'wishlist'}">${esc(stL(j.status))}</span></td><td>${stageChip(j)}</td><td>${j.date?fd_(j.date)+(j.dateTime?' '+j.dateTime:''):''}</td><td>${dl}</td><td>${offerCell(j)}</td><td title="${esc(j.nextStep||'')}">${esc(j.nextStep||'')}</td><td>${w?`<span class="tag ${w==='Me'?'tag-2':'tag-0'}">${w}</span>`:''}</td><td>${ld}</td></tr>`};
+const cells=[esc(j.org),esc(j.title),ptag(j.procType),`<span class="badge badge-${BC[j.status]||'wishlist'}">${esc(stL(j.status))}</span>`,stageChip(j),j.date?fd_(j.date)+(j.dateTime?' '+j.dateTime:''):'',dl,offerCell(j),esc(j.nextStep||''),w?`<span class="tag ${w==='Me'?'tag-2':'tag-0'}">${w}</span>`:'',ld];
+return`<tr data-st="${esc(j.status)}" onclick="ovOpen('${j.id}')">${cells.map((h,i)=>`<td class="c-${OVC[i][0]}" data-l="${OVC[i][1]}"${OVC[i][0]==='ns'?` title="${esc(j.nextStep||'')}"`:''}>${h}</td>`).join('')}</tr>`};
 const sel=(id,fn,opts,cur)=>`<select id="${id}" onchange="${fn}">${opts.map(([v,l])=>`<option value="${esc(v)}"${v===cur?' selected':''}>${esc(l)}</option>`).join('')}</select>`;
 el.innerHTML=`<div class="lib-header"><div class="lib-title"><i class="ti ti-table"></i> Overview <span class="count">${L.length}</span></div>${filt?'<button class="btn" onclick="ovReset()"><i class="ti ti-filter-off"></i> Clear filters</button>':''}</div>
 <div class="lib-controls ov-controls"><input id="ov-q" type="search" value="${esc(ovQ)}" placeholder="Filter..." oninput="ovQ=this.value;renderOverview()" class="inp">
 ${sel('ov-f','ovF=this.value;renderOverview()',[['all','All statuses'],['active','Active (excluding Rejected)'],...STAT.map(x=>[x,stL(x)])],ovF)}
 ${sel('ov-t','ovT=this.value;renderOverview()',[['','All process types'],...PTYPES.map(x=>[x,x])],ovT)}
 ${sel('ov-p','ovPreset(this.value)',[['all','Applied: any date'],['7','Applied: last 7 days'],['30','Applied: last 30 days'],['90','Applied: last 90 days'],['year','Applied: this year'],['custom','Applied: custom range...']],ovPre)}
+<span class="ov-sortm">${sel('ov-sm','ovSortSet(this.value)',OVC.map(([k,l])=>[k,'Sort by: '+l]),ovS.k)}<button class="btn" onclick="ovDir()">${ovS.d>0?'▲ Ascending':'▼ Descending'}</button></span>
 ${ovPre==='custom'?`<span class="ov-range"><label>From</label>${dI('ov-from',ovFrom,0,'','ovDate()')}<label>To</label>${dI('ov-to',ovTo,0,'','ovDate()')}</span>`:''}</div>
 <div class="ovw"><table class="ovt"><thead><tr>${th}</tr></thead><tbody>${L.map(td).join('')||'<tr><td colspan="11" style="text-align:center;color:var(--text3)">No applications.</td></tr>'}</tbody></table></div>`;
 if(had){const i=$('ov-q');i.focus();i.setSelectionRange(i.value.length,i.value.length)}}
@@ -985,7 +1032,7 @@ EV(j).forEach(e=>{const m=days(e.at.slice(0,10));if(m!==null&&m>=0&&m<=3)it.push
 if(PRE.includes(j.status)){const x=dlInfo(j);if(x&&x.show)it.push([x.cls==='red'?0:1,x.ms/864e5,j,x.txt,'calendar-due',x.cls==='red'?R:A])}
 if(j.status!=='Wishlist'&&j.followUpDate){const w=ballOf(j),me=w!=='them',n=days(j.followUpDate);if(n!==null&&n<=3)it.push([n<0?0:1,n,j,(w?(me?'Your move: ':'Waiting for them: '):'Reminder: ')+(n<0?'follow-up overdue by '+pl(-n):n===0?'follow-up today':'follow-up in '+pl(n)),'bell',me?A:B])}});
 it.sort((a,b)=>a[0]-b[0]||a[1]-b[1]);
-$('today').innerHTML=it.length?`<div style="background:#fdf3e0;border:0.5px solid #f0d9a0;border-radius:var(--radius-lg);padding:.75rem 1rem;margin-bottom:1rem;color:#6b4400"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:var(--fs-s);margin-bottom:6px"><b style="text-transform:uppercase;letter-spacing:.4px"><i class="ti ti-bell-ringing"></i> To do (${it.length})</b><span><span style="color:${A}">● your move</span> &nbsp; <span style="color:${B}">● waiting for them</span></span></div>${it.slice(0,8).map(([u,n,j,txt,ic,col])=>`<div onclick="jobModal('${j.id}')" style="display:flex;gap:8px;align-items:center;padding:4px 0;font-size:var(--fs-m);cursor:pointer"><i class="ti ti-${ic}" style="color:${col}"></i><span style="flex:1"><b>${esc(j.title)}</b> · ${esc(j.org)}</span><span style="color:${col};font-weight:${u===0?700:500}">${txt}</span></div>`).join('')}${it.length>8?`<div style="font-size:var(--fs-s)">+ more ${it.length-8}</div>`:''}</div>`:''}
+$('today').innerHTML=it.length?`<div style="background:#fdf3e0;border:0.5px solid #f0d9a0;border-radius:var(--radius-lg);padding:.75rem 1rem;margin-bottom:1rem;color:#6b4400"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:var(--fs-s);margin-bottom:6px"><b style="text-transform:uppercase;letter-spacing:.4px"><i class="ti ti-bell-ringing"></i> To do (${it.length})</b><span><span style="color:${A}">● your move</span> &nbsp; <span style="color:${B}">● waiting for them</span></span></div>${it.slice(0,8).map(([u,n,j,txt,ic,col])=>`<div class="todo-i" onclick="jobModal('${j.id}')"><i class="ti ti-${ic}" style="color:${col}"></i><span class="todo-b"><span class="todo-t"><b>${esc(j.title)}</b> · ${esc(j.org)}</span><span class="todo-m" style="color:${col};font-weight:${u===0?700:500}">${txt}</span></span></div>`).join('')}${it.length>8?`<div style="font-size:var(--fs-s)">+ more ${it.length-8}</div>`:''}</div>`:''}
 function nsRow(j){if(isEnded(j)||j.status==='On hold')return'';const v=j.nextStep||'',fu=j.followUpDate;return`<div class="rem ${nsCls(v)}" style="gap:6px;flex-wrap:wrap;width:100%;box-sizing:border-box"><i class="ti ti-arrow-big-right-lines"></i> Next step <select class="nssel" onclick="event.stopPropagation()" onchange="setNS('${j.id}',this.value)">${nsOpts(v,j)}</select><button type="button" class="btn lock-btn" title="Reminder date for this next step" onclick="event.stopPropagation();planModal('${j.id}')"><i class="ti ti-bell"></i> ${fu?'Remind '+fd_(fu):'Remind me'}</button></div>`}
 function setNS(jid,v){const j=state.jobs.find(x=>x.id===jid);j.nextStep=v;save();render()}
 function nsChg(){const v=$('j-ns').value;if(/^(Them:|Waiting)/.test(v))fuOff()}
@@ -1122,7 +1169,8 @@ let negDraft={};const cl=o=>JSON.parse(JSON.stringify(o||{})),lastR=(rs,p)=>[...
 const TAXD={months:13.92,hours:38,onss:13.07,comm:7,fpct:30,fcap:6070,days:20,allow:11180,method:'site',br:[[16720,25],[29510,40],[51070,45],[1e12,50]]};
 const taxP=()=>{try{return Object.assign({},TAXD,JSON.parse(localStorage.getItem('jt_tax')||'{}'))}catch(e){return TAXD}};
 function brTax(x,P){let t=0,lo=0;for(const[hi,r]of P.br){if(x>lo)t+=(Math.min(x,hi)-lo)*r/100;lo=hi}return t}
-function beNet(g,P){P=P||taxP();const onss=g*P.onss/100,a=g-onss,forf=Math.min(a*P.fpct/100,P.fcap),tx=Math.max(0,a-forf);let ipp;if(P.method==='statutory')ipp=Math.max(0,brTax(tx,P)-P.allow*P.br[0][1]/100);else ipp=brTax(Math.max(0,tx-P.allow),P);const base=Math.max(0,tx-P.allow),comm=(P.method==='statutory'?ipp:base)*P.comm/100,net=g-onss-ipp-comm;return{gross:g,onss,forf,taxable:tx,base,ipp,comm,net,month:net/P.months,rate:g>0?(onss+ipp+comm)/g:0}}
+function beNet(g,P){P=P||taxP();const r=beNet0(g,P);if(P.method!=='site')return r;const onss=Math.round(r.onss),ipp=Math.round(r.ipp),comm=Math.round(r.comm),net=g-onss-ipp-comm;return Object.assign({},r,{onss,ipp,comm,net,month:net/P.months,rate:g>0?(onss+ipp+comm)/g:0})}
+function beNet0(g,P){P=P||taxP();const onss=g*P.onss/100,a=g-onss,forf=Math.min(a*P.fpct/100,P.fcap),tx=Math.max(0,a-forf);let ipp;if(P.method==='statutory')ipp=Math.max(0,brTax(tx,P)-P.allow*P.br[0][1]/100);else ipp=brTax(Math.max(0,tx-P.allow),P);const base=Math.max(0,tx-P.allow),comm=(P.method==='statutory'?ipp:base)*P.comm/100,net=g-onss-ipp-comm;return{gross:g,onss,forf,taxable:tx,base,ipp,comm,net,month:net/P.months,rate:g>0?(onss+ipp+comm)/g:0}}
 const eur=n=>'€ '+Math.round(n).toLocaleString('en-US'),annOf=(v,b)=>b==='m'?v*taxP().months:v;
 function offerOf(j){const o=(j.ph||{}).oc,n=o&&o.neg,rs=n&&n.gross&&n.gross.rounds||[],ag=lastR(rs,'agreed'),th=lastR(rs,'them'),r=ag||th;if(!r||!(+r.v>0))return null;return{annual:annOf(+r.v,n.basis),agreed:!!ag}}
 const offerCell=j=>{const o=offerOf(j);return o?(o.agreed?'<b>'+eur(o.annual)+'</b> <small>agreed</small>':eur(o.annual)):''};
